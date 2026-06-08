@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Тест по корпоративной культуре</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar"><div class="brand">Корпоративная культура</div><nav><a class="active" href="index.html">Начало</a><a href="test.html">Тест</a></nav></header>
+<main class="hero">
+  <section class="card intro">
+    <p class="eyebrow">Обучающий тест</p>
+    <h1>Тест по корпоративной культуре компании</h1>
+    <p class="lead">Проверьте знание миссии, ценностей, лидерских компетенций, декомпозиции, аналитики, переговоров, делегирования и грейдовой системы.</p>
+    <div class="info-grid">
+      <div><b>20 вопросов</b><span>в одном прохождении</span></div>
+      <div><b>4 варианта</b><span>один правильный ответ</span></div>
+      <div><b>Новый набор</b><span>при каждом запуске</span></div>
+    </div>
+    <p class="note">Вопросы формируются только по материалам прикрепленного файла «Корпоративная культура компании».</p>
+    <a class="btn primary" href="test.html" id="startBtn">Начать тест</a>
+  </section>
+</main>
+<script>
+  document.getElementById('startBtn').addEventListener('click', () => {
+    localStorage.removeItem('corpQuizSession');
+    localStorage.removeItem('corpQuizAnswers');
+  });
+</script>
+</body>
+</html>

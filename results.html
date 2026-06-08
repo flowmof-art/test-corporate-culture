@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ответы и разбор ошибок</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar"><div class="brand">Корпоративная культура</div><nav><a href="index.html">Начало</a><a href="test.html">Тест</a><a class="active" href="results.html">Результаты</a></nav></header>
+<main class="wrap">
+  <section class="card result-card">
+    <p class="eyebrow">Итоги</p>
+    <h1>Ответы и разбор ошибок</h1>
+    <div class="scorebox">
+      <div><b id="scoreCount">0/20</b><span>правильных ответов</span></div>
+      <div><b id="scorePercent">0%</b><span>результат</span></div>
+      <div><b id="scoreGrade">—</b><span>итоговая оценка</span></div>
+    </div>
+    <div class="actions"><a class="btn primary" href="test.html" id="retryBtn">Пройти тест заново</a><a class="btn ghost" href="index.html">На главную</a></div>
+  </section>
+  <section class="card mistakes" id="mistakesBlock"><h2>Разбор ошибок</h2><div id="mistakesList"></div></section>
+  <section class="card"><h2>Все вопросы</h2><div id="allList" class="review-list"></div></section>
+</main>
+<script src="questions.js"></script>
+<script src="results.js"></script>
+</body>
+</html>

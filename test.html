@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Тест</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar"><div class="brand">Корпоративная культура</div><nav><a href="index.html">Начало</a><a class="active" href="test.html">Тест</a></nav></header>
+<main class="wrap">
+  <section class="card quiz-card">
+    <div class="quiz-head">
+      <div><p class="eyebrow" id="typeLabel">Вопрос</p><h1 id="progress">Вопрос 1 из 20</h1></div>
+      <div class="pill" id="answeredCount">0/20</div>
+    </div>
+    <div class="bar"><span id="barFill"></span></div>
+    <h2 id="questionText"></h2>
+    <div id="options" class="options"></div>
+    <div class="actions">
+      <button class="btn ghost" id="restartBtn">Начать заново</button>
+      <button class="btn primary" id="nextBtn" disabled>Следующий вопрос</button>
+    </div>
+  </section>
+</main>
+<script src="questions.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
